@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Nithisha Vellaturi is a frontend developer focused on React.js, TypeScript, responsive product interfaces, and polished modern web experiences."
+    />
+    <meta
+      name="keywords"
+      content="Nithisha Vellaturi, Frontend Developer, React Developer, TypeScript Portfolio, Web Developer, Tailwind CSS"
+    />
+    <meta name="author" content="Nithisha Vellaturi" />
+    <meta name="theme-color" content="#07111f" />
+    <meta property="og:title" content="Nithisha Vellaturi | Frontend Developer" />
+    <meta
+      property="og:description"
+      content="Premium React and TypeScript portfolio showcasing frontend engineering, UI craftsmanship, and product-focused development."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/og-preview.svg" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nithisha Vellaturi | Frontend Developer" />
+    <meta
+      name="twitter:description"
+      content="React.js and TypeScript portfolio with modern SaaS-inspired design, animations, and responsive product storytelling."
+    />
+    <meta name="twitter:image" content="/og-preview.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Nithisha Vellaturi | Frontend Developer</title>
+    <script>
+      const storedTheme = localStorage.getItem('nithisha-theme')
+      const preferredTheme =
+        storedTheme ??
+        (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+      document.documentElement.dataset.theme = preferredTheme
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nithisha Vellaturi",
+        "jobTitle": "Frontend Developer",
+        "email": "mailto:nithishavellaturi@gmail.com",
+        "telephone": "+91 9347792898",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ongole",
+          "addressRegion": "Andhra Pradesh",
+          "addressCountry": "India"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "QIS College of Engineering and Technology"
+          }
+        ],
+        "knowsAbout": [
+          "React.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "JavaScript",
+          "Frontend Development"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

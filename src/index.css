@@ -1,0 +1,192 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --background: #07111f;
+  --background-elevated: #0a1526;
+  --surface: rgba(8, 18, 33, 0.72);
+  --surface-strong: rgba(10, 23, 42, 0.88);
+  --surface-soft: rgba(255, 255, 255, 0.08);
+  --border: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(96, 165, 250, 0.32);
+  --text-primary: #eff6ff;
+  --text-secondary: #bfd0ef;
+  --text-muted: #8ca2c6;
+  --accent: #2563eb;
+  --accent-strong: #1e40af;
+  --accent-soft: #60a5fa;
+  --accent-glow: rgba(96, 165, 250, 0.38);
+  --shadow-card: 0 30px 90px rgba(2, 8, 23, 0.35);
+  --ring-glow:
+    0 0 0 1px rgba(96, 165, 250, 0.18),
+    0 24px 80px rgba(37, 99, 235, 0.18);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --background: #eff6ff;
+  --background-elevated: #ffffff;
+  --surface: rgba(255, 255, 255, 0.76);
+  --surface-strong: rgba(255, 255, 255, 0.92);
+  --surface-soft: rgba(37, 99, 235, 0.08);
+  --border: rgba(37, 99, 235, 0.12);
+  --border-strong: rgba(37, 99, 235, 0.22);
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --accent: #2563eb;
+  --accent-strong: #1d4ed8;
+  --accent-soft: #60a5fa;
+  --accent-glow: rgba(37, 99, 235, 0.18);
+  --shadow-card: 0 28px 70px rgba(15, 23, 42, 0.12);
+  --ring-glow:
+    0 0 0 1px rgba(37, 99, 235, 0.12),
+    0 18px 60px rgba(37, 99, 235, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(37, 99, 235, 0.24), transparent 36%),
+    radial-gradient(circle at top right, rgba(14, 165, 233, 0.18), transparent 32%),
+    linear-gradient(180deg, var(--background-elevated) 0%, var(--background) 100%);
+  color: var(--text-primary);
+}
+
+body::before,
+body::after {
+  content: '';
+  pointer-events: none;
+  position: fixed;
+  inset: auto;
+  z-index: -1;
+  border-radius: 9999px;
+  filter: blur(80px);
+}
+
+body::before {
+  top: 5%;
+  right: 8%;
+  height: 16rem;
+  width: 16rem;
+  background: rgba(96, 165, 250, 0.14);
+}
+
+body::after {
+  bottom: 10%;
+  left: 4%;
+  height: 18rem;
+  width: 18rem;
+  background: rgba(37, 99, 235, 0.16);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(96, 165, 250, 0.28);
+  color: var(--text-primary);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.section-shell {
+  width: min(1180px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.glass-panel {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  backdrop-filter: blur(24px);
+}
+
+.glass-panel-strong {
+  border: 1px solid var(--border-strong);
+  background: var(--surface-strong);
+  box-shadow: var(--ring-glow);
+  backdrop-filter: blur(28px);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #eff6ff 0%, #60a5fa 58%, #93c5fd 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+:root[data-theme='light'] .gradient-text {
+  background: linear-gradient(135deg, #0f172a 0%, #2563eb 58%, #60a5fa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.dot-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.12) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.section-anchor {
+  scroll-margin-top: 6rem;
+}
+
+.headline-font {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow:
+      0 0 0 0 rgba(96, 165, 250, 0.2),
+      0 18px 60px rgba(37, 99, 235, 0.12);
+  }
+  50% {
+    box-shadow:
+      0 0 0 12px rgba(96, 165, 250, 0),
+      0 24px 80px rgba(37, 99, 235, 0.2);
+  }
+}
+
+.float-card {
+  animation: float 7s ease-in-out infinite;
+}
+
+.pulse-glow {
+  animation: pulse-glow 3.2s ease-in-out infinite;
+}
