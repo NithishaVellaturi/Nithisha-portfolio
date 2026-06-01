@@ -23,7 +23,7 @@ VITE_WEB3FORMS_ACCESS_KEY=your_web3forms_access_key
 1. Open `https://app.netlify.com/`
 2. Choose `Add new site` -> `Import an existing project`
 3. Select `GitHub`
-4. Pick `vellaturinithisha/Nithisha-Portfolio`
+4. Pick `NithishaVellaturi/Nithisha-portfolio`
 5. Use:
    `Build command: npm run build`
    `Publish directory: dist`
@@ -33,7 +33,7 @@ VITE_WEB3FORMS_ACCESS_KEY=your_web3forms_access_key
 ## Vercel
 
 1. Open `https://vercel.com/new`
-2. Import `vellaturinithisha/Nithisha-Portfolio`
+2. Import `NithishaVellaturi/Nithisha-portfolio`
 3. Keep the detected Vite settings
 4. Add `VITE_WEB3FORMS_ACCESS_KEY`
 5. Deploy
