@@ -1,23 +1,45 @@
 ## Public Deployment
 
-### Fastest option: Netlify Drop
+This project is ready for both Netlify and Vercel.
 
-1. Open `https://app.netlify.com/drop`
-2. Drag either of these into the page:
-   - `C:\Nithisha web\dist`
-   - `C:\Nithisha web\nithisha-portfolio-netlify.zip`
-3. Netlify will publish the site and give you a public URL.
+## Required Environment Variable
 
-### Important notes
+Set this in your hosting dashboard before publishing:
 
-- This project already includes the SPA redirect needed for React Router.
-- The contact form is configured for Web3Forms through `VITE_WEB3FORMS_ACCESS_KEY`.
-- If you later deploy from a Git repository instead of uploading `dist`, add the same env var in your hosting dashboard.
-
-### Local rebuild before redeploying
-
-```powershell
-npm run build
+```env
+VITE_WEB3FORMS_ACCESS_KEY=your_web3forms_access_key
 ```
 
-After rebuilding, upload the updated `dist` folder again.
+## Netlify
+
+### Drag-and-drop publish
+
+1. Run `npm run build`
+2. Open `https://app.netlify.com/drop`
+3. Drag `C:\Nithisha web\dist` into the page
+
+### GitHub publish
+
+1. Open `https://app.netlify.com/`
+2. Choose `Add new site` -> `Import an existing project`
+3. Select `GitHub`
+4. Pick `vellaturinithisha/Nithisha-Portfolio`
+5. Use:
+   `Build command: npm run build`
+   `Publish directory: dist`
+6. Add `VITE_WEB3FORMS_ACCESS_KEY`
+7. Deploy the site
+
+## Vercel
+
+1. Open `https://vercel.com/new`
+2. Import `vellaturinithisha/Nithisha-Portfolio`
+3. Keep the detected Vite settings
+4. Add `VITE_WEB3FORMS_ACCESS_KEY`
+5. Deploy
+
+## Notes
+
+- React Router support is already configured for both platforms.
+- Netlify uses `public/_redirects` and `netlify.toml`.
+- Vercel uses `vercel.json`.
