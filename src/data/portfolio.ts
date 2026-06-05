@@ -182,9 +182,9 @@ export const portfolioData = {
       'Enterprise architecture',
     ],
     liveDemoHref:
-      'mailto:nithishavellaturi@gmail.com?subject=TrackSecure%20Live%20Demo%20Request',
+      'https://phone-number-tracking-zq9mzqzxp-nithishavellaturis-projects.vercel.app/',
     sourceHref: 'https://github.com/vellaturinithisha/Phone-Number-Tracking-',
-    note: 'Live walkthrough access can be shared directly on request.',
+    note: 'Hosted on Vercel for live demo access.',
   },
   projectSlides: [
     {

@@ -60,7 +60,12 @@ export default function ProjectsSection() {
           </div>
 
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-            <ButtonLink href={project.liveDemoHref} variant="primary">
+            <ButtonLink
+              href={project.liveDemoHref}
+              target="_blank"
+              rel="noreferrer"
+              variant="primary"
+            >
               <FaArrowUpRightFromSquare className="h-4 w-4" />
               Live Demo
             </ButtonLink>
@@ -74,7 +79,9 @@ export default function ProjectsSection() {
               GitHub Repository
             </ButtonLink>
           </div>
-          <p className="mt-4 text-sm text-[var(--text-muted)]">{project.note}</p>
+          {project.note && (
+            <p className="mt-4 text-sm text-[var(--text-muted)]">{project.note}</p>
+          )}
         </Reveal>
 
         <Reveal delay={0.08}>
